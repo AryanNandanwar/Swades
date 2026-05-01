@@ -8,3 +8,6 @@ export function createDb() {
 }
 
 export const db = createDb();
+
+// Export schema directly for convenience
+export * from "./schema";

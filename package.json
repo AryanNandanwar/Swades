@@ -32,7 +32,8 @@
     "db:push": "turbo -F @test-evals/db db:push",
     "db:studio": "turbo -F @test-evals/db db:studio",
     "db:generate": "turbo -F @test-evals/db db:generate",
-    "db:migrate": "turbo -F @test-evals/db db:migrate"
+    "db:migrate": "turbo -F @test-evals/db db:migrate",
+    "eval": "bun run scripts/eval.ts"
   },
   "dependencies": {
     "@test-evals/env": "workspace:*",
@@ -42,6 +43,7 @@
   "devDependencies": {
     "@test-evals/config": "workspace:*",
     "@types/bun": "catalog:",
+    "commander": "^12.1.0",
     "turbo": "^2.8.12",
     "typescript": "catalog:"
   },
